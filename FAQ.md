@@ -11,7 +11,8 @@ nbrowser_search(){
 now if i called `nbrowser` and typed `?ddg music` it well open `http://duckduckgo.com/?q=music`
 ```
 # pro tips:
-- you can symlink that file, and then call the same search engine using different keywords (ddg -> duckduckgo). 
+- you can symlink that file, and then call the same search engine using different keywords
+  like (ddg -> duckduckgo), (git -> github) ...
 - you can use parts of the search query as condition to construct different urls
   like if it start with '-p' return pictures url, "-v" for videos, "-n" for news... 
 ```
