@@ -22,3 +22,29 @@ or if you wan't to completely disable it add this to your config file
 _clean_url(){
 	echo "$@"
 }
+```
+## Browsers
+you can add additional browsers by adding something like this to your config file:
+
+```bash
+browser_count=$((browser_count+1))
+installed_browsers[$browser_count]="Browser Name	:	path/to/browser -args"
+```
+
+the `$browser_count` variable is used to keep track of how many browsers in the list,so you don't accidentally overwrite the list
+
+so every time you want to add a browser you need to add `browser_count=$((browser_count+1))` before it like this
+
+```bash
+browser_count=$((browser_count+1))
+installed_browsers[$browser_count]="Browser1 Name	:	path/to/browser1 -args"
+browser_count=$((browser_count+1))
+installed_browsers[$browser_count]="Browser2 Name	:	path/to/browser2 -args"
+browser_count=$((browser_count+1))
+installed_browsers[$browser_count]="Browser3 Name	:	path/to/browser3 -args"
+```
+and this is an example of how to add a firefox profile to the list
+```bash
+browser_count=$((browser_count+1))
+installed_browsers[$browser_count]="Firefox ProfileName	:	$(which firefox) -P profilename"
+```
