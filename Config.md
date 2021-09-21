@@ -48,8 +48,6 @@ and this is an example of how to add a firefox profile to the list
 browser_count=$((browser_count+1))
 installed_browsers[$browser_count]="Firefox ProfileName	:	$(which firefox) -P profilename"
 ```
-
-
 ```
 # pro tips:
 - $browser_count variable actually start form 2,
@@ -57,4 +55,8 @@ installed_browsers[$browser_count]="Firefox ProfileName	:	$(which firefox) -P pr
   installed_browsers[1]="Default Browser	:	path/to/browser -args"
 - you can also use installed_browsers[0] by I suggest to keep it to special action like opening an html file or a pdf
 - when adding a browser, before and after the colon (:) those are not spaces but tabs (\t), one tab before colon and one after
+```
+## Search Engines
+```
+ENGINES["keyword"]="http://duckduckgo.com/?q="
 ```
