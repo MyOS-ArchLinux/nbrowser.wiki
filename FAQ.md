@@ -51,10 +51,12 @@ now if i called `nbrowser` and typed `!ddg music` it well search ddg for the que
   - `_notify` : show an msg. (_notify "msg")
   - `_choose` : show a menu and print the selected line. (echo "arg" | _choose)
   - `_clean_url` : remove tracking parameters from url (_clean_url "url")
+  - `_copy_to_clipboard` : copy to clipboard (_copy_to_clipboard "text")
   - `open_video_with` : show menu to open video with. (open_video_with "url")
   - `open_picture_with` : show menu to open picture with. (open_picture_with "url")
   - `open_in_browser` : show menu to open url in browser. (open_in_browser "url")
   - `url_handler` : clean url then open with. (url_handler "url")
+
 # variables
   $NBROWSER_DEFAULT_SEARCH : the name of the default search engine
   + any variable from the config file ".config/nbrowser/config"
