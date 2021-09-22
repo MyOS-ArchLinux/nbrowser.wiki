@@ -45,7 +45,7 @@ now if i called `nbrowser` and typed `!ddg music` it well search ddg for the que
 - bangs and `nbrowser` share the same shell environment, so you can read variables or
   call any function available in `nbrowser`.
 
-# functions
+## functions
   - `has` : to check for installed dependencies. (has "arg")
   - `_pemx` : show an error msg and exit. (_pemx "msg")
   - `_notify` : show an msg. (_notify "msg")
@@ -57,7 +57,7 @@ now if i called `nbrowser` and typed `!ddg music` it well search ddg for the que
   - `open_in_browser` : show menu to open url in browser. (open_in_browser "url")
   - `url_handler` : clean url then open with. (url_handler "url")
 
-# variables
+## variables
   $NBROWSER_DEFAULT_SEARCH : the name of the default search engine
   + any variable from the config file ".config/nbrowser/config"
 ```
