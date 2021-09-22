@@ -57,6 +57,12 @@ installed_browsers[$browser_count]="Firefox ProfileName	:	$(which firefox) -P pr
 - when adding a browser, before and after the colon (:) those are not spaces but tabs (\t), one tab before colon and one after
 ```
 ## Search Engines
+there is two ways to add search engines to `nbrowser`
+
+the sample one is to add a variable to the `ENGINES` array in your config file that is used to construct an *URL*
+
+this is a sample example of duckduckgo search engine that can be called by typing `?ddg search query`
 ```
-ENGINES["keyword"]="http://duckduckgo.com/?q="
+ENGINES["ddg"]="http://duckduckgo.com/?q="
 ```
+the other one [see here](https://github.com/MyOS-ArchLinux/nbrowser/wiki/FAQ#how-to-add-a-custom-search-engine)
