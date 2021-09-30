@@ -6,6 +6,8 @@
 NBROWSER_DEFAULT_SEARCH   Default search engine to use. (default: duckduckgo)
 NBROWSER_PDF_VIEWER       Pdf Viewer to use when opening pdf files. (default: zathura)
 NBROWSER_HTML_EDITOR      TEXT Editor to use when opening html files. (default: subl)
+NBROWSER_PLAYER           Player to use when playing a video.
+NBROWSER_DOWNLOADER       Downloader to use when downloading a video.
 ```
 
 `bangs` and `nbrowser` share the same shell environment, so you can add variables that needed by specific bang to the config file like `APIKEYS`...
