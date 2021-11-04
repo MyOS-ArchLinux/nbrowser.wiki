@@ -5,7 +5,7 @@
 this is a sample example of duckduckgo search engine saved in `.config/nbrowser/engines/ddg`
 ```bash
 nbrowser_search(){
-	echo "http://duckduckgo.com/?q=$@"
+  echo "http://duckduckgo.com/?q=$@"
 }
 ```
 now if i called `nbrowser` and typed `?ddg music` it well open `http://duckduckgo.com/?q=music`
@@ -60,4 +60,25 @@ now if i called `nbrowser` and typed `!ddg music` it well search ddg for the que
 ## variables
   $NBROWSER_DEFAULT_SEARCH : the name of the default search engine
   + any variable from the config file ".config/nbrowser/config"
+```
+
+# How to add a custom URL bang (ubang) ?
+- You need to create a file in `.config/nbrowser/ubangs/` directory with the name of the `keyword` you want it to be called with.
+- in that file you need to create `nbrowser_ubang()` function which **receive** the URL.
+
+this is a sample example which redirect the URL to `open_video_with()` function saved in `.config/nbrowser/ubangs/p`
+```bash
+nbrowser_ubang() {
+  open_video_with "$*"
+}
+
+```
+now if i called `nbrowser "https://example.com/"` and typed `!p` it well open the **Video Menu** and then you can choose play the URL or download it
+
+
+```
+# pro tips:
+- ubangs are like bangs share the same shell environment with `nbrowser`
+- you can make an ubang to scan the url with virustotal, shorten it,
+  generate a qr code to easily share it with your phone, or add it to local bookmark manager (ex: buku) ... 
 ```
