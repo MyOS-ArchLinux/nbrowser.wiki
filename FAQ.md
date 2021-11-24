@@ -98,4 +98,6 @@ now if i called `nbrowser "https://example.com/"` it well open the **Video Menu*
 ```
 # pro tips:
 - dbangs are like bangs share the same shell environment with `nbrowser`
+- the regex i am using ignore the subdomains, so if you made a bang for "domain.com", all urls *.domain.com well be redirected to that bang
+- if you want to run different functions for subdomains or only a specific subdomain make sure to check for that in your bang
 ```
