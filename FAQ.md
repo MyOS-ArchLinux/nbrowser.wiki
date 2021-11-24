@@ -75,10 +75,27 @@ nbrowser_ubang() {
 ```
 now if i called `nbrowser "https://example.com/"` and typed `!p` it well open the **Video Menu** and then you can choose play the URL or download it
 
-
 ```
 # pro tips:
 - ubangs are like bangs share the same shell environment with `nbrowser`
 - you can make an ubang to scan the url with virustotal, shorten it,
   generate a qr code to easily share it with your phone, or add it to local bookmark manager (ex: buku) ... 
+```
+
+# How to add a custom domain bang (dbang) ?
+- You need to create a file in `.config/nbrowser/dbangs/` directory with the name of the `domain` you want.
+- in that file you need to create `nbrowser_dbang()` function which **receive** the URL.
+
+this is a sample example which force open example.com URLs with `open_video_with()` function saved in `.config/nbrowser/dbangs/example.com`
+```bash
+nbrowser_dbang() {
+  open_video_with "$*"
+}
+
+```
+now if i called `nbrowser "https://example.com/"` it well open the **Video Menu** and then you can choose play the URL or download it
+
+```
+# pro tips:
+- dbangs are like bangs share the same shell environment with `nbrowser`
 ```
