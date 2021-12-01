@@ -1,6 +1,6 @@
 # How to add a custom search engine?
 - You need to create a file in `.config/nbrowser/engines/` directory with the name of the `keyword` you want it to be called with.
-- in that file you need to create `nbrowser_search()` function which **receive** the search query and then use it to construct an **URL**
+- in that file you need to create `nbrowser_search()` function which **receive** the search query and then use it to construct a **URL**
 
 this is a sample example of duckduckgo search engine saved in `.config/nbrowser/engines/ddg`
 ```bash
@@ -83,17 +83,27 @@ now if i called `nbrowser "https://example.com/"` and typed `!p` it well open th
 ```
 
 # How to add a custom domain bang (dbang) ?
+```
+- What is a dbang??
+the idea is : when you send a URL to nbrowser it well extract the domain and check if you have a specific dbang for it then
+  run the dbang without any need for an interaction
+else
+  show the default Menu
+```
+
 - You need to create a file in `.config/nbrowser/dbangs/` directory with the name of the `domain` you want.
 - in that file you need to create `nbrowser_dbang()` function which **receive** the URL.
 
-this is a sample example which force open example.com URLs with `open_video_with()` function saved in `.config/nbrowser/dbangs/example.com`
+this is a sample example which force open example.com URLs with `mpv` saved in `.config/nbrowser/dbangs/example.com`
+
 ```bash
 nbrowser_dbang() {
-  open_video_with "$*"
+  { setsid -f mpv "$*" >/dev/null 2>&1 ; }
 }
 
 ```
-now if i called `nbrowser "https://example.com/"` it well open the **Video Menu** and then you can choose play the URL or download it
+
+now if i called `nbrowser "https://example.com/something"`, nbrowser well play that URL with `mpv`
 
 ```
 # pro tips:
