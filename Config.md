@@ -68,3 +68,10 @@ this is a sample example of duckduckgo search engine that can be called by typin
 ENGINES["ddg"]="http://duckduckgo.com/?q="
 ```
 the other one [see here](https://github.com/MyOS-ArchLinux/nbrowser/wiki/FAQ#how-to-add-a-custom-search-engine)
+
+```
+# pro bangs
+if you are lazy like me , you can add all duckduckgo shortcuts by using engines.json file
+
+wget https://duckduckgo.com/bang.js -O $HOME/.config/nbrowser/engines/engines.json
+```
