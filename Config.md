@@ -73,5 +73,5 @@ the other one [see here](https://github.com/MyOS-ArchLinux/nbrowser/wiki/FAQ#how
 # pro bangs
 if you are lazy like me , you can add all duckduckgo shortcuts by using engines.json file
 
-wget https://duckduckgo.com/bang.js -O $HOME/.config/nbrowser/engines/engines.json
+wget https://duckduckgo.com/bang.js -O $HOME/.config/nbrowser/engines.json
 ```
