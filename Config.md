@@ -4,16 +4,16 @@
 ## Variables
 ```
 NBROWSER_DEFAULT_SEARCH   Default search engine to use. (default: duckduckgo)
-NBROWSER_PDF_VIEWER       Pdf Viewer to use when opening pdf files. (default: zathura)
-NBROWSER_HTML_EDITOR      TEXT Editor to use when opening html files. (default: subl)
-NBROWSER_PLAYER           Player to use when playing a video.
-NBROWSER_DOWNLOADER       Downloader to use when downloading a video.
+NBROWSER_PDF_VIEWER       Pdf Viewer to use when opening pdf files.
+NBROWSER_HTML_EDITOR      TEXT Editor to use when opening html files.
+NBROWSER_PLAYER           Player to use when playing a video. (default: mpv, vlc)
+NBROWSER_DOWNLOADER       Downloader to use when downloading a video. (default: yt-dlp, youtube-dl)
 ```
 
 `bangs` and `nbrowser` share the same shell environment, so you can add variables that needed by specific bang to the config file like `APIKEYS`...
 
 ## Functions
-i made it possible to overwrite two functions: `_copy_to_clipboard` and `_clean_url`
+i made it possible to overwrite 3 functions: `_copy_to_clipboard` and `_clean_url` , `_gemini_handler`
 
 the first one as the name indicate is used to copy text to the clipboard, the version that is included in the script use `xclip` as backend, but you may want to use something else.
 
@@ -25,6 +25,8 @@ _clean_url(){
 	echo "$@"
 }
 ```
+the third one is `_gemini_handler` which handle [gemini protocol](https://gemini.circumlunar.space/), by default it just add a [proxy](https://proxy.vulpes.one/gemini/) to the start of the url, but you can change that to use a local client.
+
 ## Browsers
 you can add additional browsers by adding something like this to your config file:
 
